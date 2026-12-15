@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070e1b"><meta name="description" content="CBSE Class 10 Science NCERT study library with 108 locally stored AI-rendered science illustrations, 140 detailed lesson topics, reviewed quiz questions and offline support.">
+<title>SCIENCE X · NCERT Visual Studio</title>
+<link rel="icon" type="image/png" href="assets/icon.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css"><script defer src="cloud-config.js"></script><script defer src="accounts.js"></script><script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="Main navigation">
+<div class="side-head"><button class="brand" data-go="home" aria-label="Science X home"><span class="brand-icon">✦</span><span><b>SCIENCE<span class="brand-x">X</span></b><small>CBSE • CLASS 10 • NCERT</small></span></button><button class="close-side" id="closeSide" aria-label="Close navigation">✕</button></div>
+<div class="side-group"><div class="nav-caption">WORKSPACE</div><button class="side-item" data-go="home"><span class="nav-symbol">▦</span>Dashboard</button><button class="side-item" data-go="atlas"><span class="nav-symbol">◈</span>All illustrations <span class="nav-counter">108</span></button><button class="side-item" data-go="revision"><span class="nav-symbol">∑</span>Revision bank</button><button class="side-item" data-go="practice"><span class="nav-symbol">✓</span>Quiz practice</button></div>
+<div class="side-group"><div class="nav-caption">MY LEARNING</div><button class="side-item" id="sidebarAccountBtn" type="button"><span class="nav-symbol">☁</span><span id="sidebarAccount">Student profile</span></button></div>
+<div class="side-group"><div class="sidebar-progress-short" id="sidebarProgress"><div>Textbook progress <b id="sidebarProgressPercent">0%</b></div><div class="learning-track" role="presentation"><span id="sidebarProgressFill" style="width:0%"></span></div><small id="sidebarStreak">🔥 0-day streak</small></div></div>
+<div class="side-group"><div class="nav-caption">NCERT CHAPTERS</div><div id="sideChapters"></div></div>
+<div class="side-foot"><span class="tiny-pill">● DARK-ONLY EDITION</span><p>Every topic has an illustration. All images are stored locally, not loaded from Google or external servers.</p><a href="https://ncert.nic.in/textbook.php?jesc1=1-11" target="_blank" rel="noopener">Official NCERT textbook ↗</a></div>
+</aside>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<div class="workspace">
+<header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div class="breadcrumb">SCIENCE X <span class="slash">/</span> <span id="crumb">Dashboard</span></div><div class="top-right"><button class="search-trigger" id="searchBtn">⌕ <span>Search a chapter, topic or illustration</span><kbd>Ctrl K</kbd></button><span id="syncPill" class="sync-pill" aria-live="polite">● Saved on device</span><button type="button" id="accountBtn" class="account-top-btn" aria-label="Open student profile">◉ My profile</button></div></header>
+<main id="view" class="view" tabindex="-1"></main>
+<footer class="foot"><span>SCIENCE X <b>•</b> NCERT-aligned learning platform</span><span>AI-created images for illustration • Not official NCERT figure reproductions</span></footer>
+</div></div>
+<div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Search Science X" hidden><div class="shade" id="searchShade"></div><div class="search-panel"><div class="search-input-line">⌕ <input id="searchInput" placeholder="Search topics, experiments, organ systems, formulas…" autocomplete="off"><button id="searchClose">Esc</button></div><div id="searchResults" class="search-results"></div><div class="modal-hint">Select a result to open it • Press Esc to close</div></div></div>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Illustration viewer" hidden><div class="viewer-shade" id="viewerShade"></div><div class="viewer-wrap"><div class="viewer-top"><div><small id="viewerChapter"></small><h3 id="viewerTitle"></h3></div><button id="viewerClose" class="viewer-close" aria-label="Close illustration">✕</button></div><img id="viewerImage" alt=""><p id="viewerDetail"></p><div class="viewer-controls"><a id="viewerNcert" href="#" target="_blank" rel="noopener">Read official chapter ↗</a><button id="viewerPrev">← Previous</button><span id="viewerIndex"></span><button id="viewerNext">Next →</button></div></div></div>
+<div class="account-modal" id="accountModal" role="dialog" aria-modal="true" aria-label="Student profiles and cloud sign in" hidden>
+ <div class="account-shade" id="accountShade"></div>
+ <div class="account-panel" id="accountPanel"></div>
+</div>
+</body></html>
